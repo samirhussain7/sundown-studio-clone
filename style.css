@@ -12,7 +12,7 @@ body {
   font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
 }
 .intro {
-  position: absolute;
+  position: fixed;
   z-index: 9999;
   top: 0;
   left: 0;
@@ -24,11 +24,9 @@ body {
 main {
   position: absolute;
   width: 100vw;
-  top: 0;
   margin: 0 auto;
   z-index: 9;
   overflow: hidden;
-  background-color: transparent;
 }
 .slide {
   display: none;
@@ -47,7 +45,7 @@ nav img {
   transition: all ease 0.4s;
 }
 nav {
-  z-index: 999;
+  z-index: 1000;
   width: 100%;
   display: flex;
   align-items: center;
@@ -64,8 +62,6 @@ ul {
 }
 .menu {
   display: none;
-  position: relative;
-  z-index: 999;
 }
 a {
   text-decoration: none;
@@ -588,7 +584,6 @@ main .footer {
 
 @media (max-width: 600px) {
   .main {
-    background-color: #efeae3;
     position: relative;
     margin: 0 auto;
     overflow-x: hidden;
@@ -608,8 +603,6 @@ main .footer {
     height: 45%;
     border-bottom-left-radius: 40px;
     border-bottom-right-radius: 40px;
-    position: relative;
-    z-index: 101;
 
     display: flex;
     flex-direction: column;
@@ -618,7 +611,6 @@ main .footer {
     padding: 6vw;
     padding-bottom: 10vw;
     font-size: 1.6rem;
-    text-decoration: underline;
   }
   .top h1:active {
     opacity: 0.5;
@@ -643,7 +635,7 @@ main .footer {
   }
   nav {
     position: relative;
-    z-index: 99;
+    z-index: 105;
     width: 100%;
     display: flex;
     align-items: center;
@@ -657,7 +649,7 @@ main .footer {
   .menu {
     display: block;
     position: relative;
-    z-index: 999;
+    z-index: 106;
   }
   .menu button {
     user-select: none;
@@ -668,7 +660,7 @@ main .footer {
     border: 1px solid rgb(138, 136, 136);
     background-color: transparent;
     position: relative;
-    z-index: 999;
+    z-index: 107;
   }
   .menu button:active {
     opacity: 0.8;
@@ -763,7 +755,7 @@ main .footer {
   }
   .actual-text .left h1 {
     font-size: 6.6vw;
-    line-height: 6vw;
+    line-height: 7vw;
     font-weight: 700;
     letter-spacing: -1.5px;
     padding-left: 2.5vw;
@@ -858,7 +850,7 @@ main .footer {
   }
   .sec-3 .container {
     width: 90vw;
-    height: 85vh;
+    height: 95vh;
     border-radius: 15px;
     margin: 0 auto;
     display: flex;
@@ -911,15 +903,15 @@ main .footer {
     z-index: -1;
 
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     justify-content: space-around;
     flex-direction: column;
     padding-top: 38vw;
   }
   .last-page>h1{
-    font-size: 23.7vw;
+    font-size: 23vw;
     border-bottom: 1px solid #666;
-    letter-spacing: -5px;
+    letter-spacing: -2px;
     text-align: right;
     line-height: 30vw;
     padding-top: 28vw;
@@ -952,6 +944,8 @@ main .footer {
   }
 
   .last-page .bottom{
+    gap: 10vw;
+    flex-wrap: wrap;
     padding-bottom: 0vw;
   }
   .last-page .bottom p{
@@ -959,6 +953,7 @@ main .footer {
   }
   .last-page .anime{
     height: 70vw;
+    filter: blur(20px);
   }
   .swiper {
     padding: 0 5vw;

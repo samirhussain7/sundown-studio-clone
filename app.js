@@ -58,6 +58,7 @@ function introAnimation(){
 
   setTimeout(() => {
     introDiv.style.top = '-100%';
+    introDiv.style.zIndex = '-1';
   }, 3000);
 }
 
@@ -109,27 +110,6 @@ Execution.addEventListener("click",function(){
 })
 
 
-
-function Swiperjs(){
-  var swiper = new Swiper('.swiper', {
-      slidesPerView: 3.4,
-      direction: getDirection(),
-      on: {
-        resize: function () {
-          swiper.changeDirection(getDirection());
-        },
-      },
-    });
-
-    function getDirection() {
-      var windowWidth = window.innerWidth;
-      var direction = window.innerWidth <= 760 ? 'horizontal' : 'horizontal';
-
-      return direction;
-    }
-}
-
-// Swiperjs()
 
 var swiper = new Swiper('.swiper', {
   // Default settings (Mobile ke liye)
