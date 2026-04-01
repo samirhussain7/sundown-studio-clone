@@ -59,7 +59,7 @@ function introAnimation(){
   setTimeout(() => {
     introDiv.style.top = '-100%';
     introDiv.style.zIndex = '-1';
-  }, 3000);
+  }, 900);
 }
 
 introAnimation()
